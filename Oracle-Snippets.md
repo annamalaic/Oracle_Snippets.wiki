@@ -4,12 +4,12 @@ Redshift
 2. COPY command is to load large amount of data efficiently
 3. CANCEL <<PID>>; - to cancel the current runnig query
 4. To get the PID of the current running query
+--
 SELECT pid,
        trim(user_name), starttime, substring(query,1,20)
   FROM stv_recents
  WHERE status = 'Running';
 --
-
 TRUNCATE TABLE REUSE STORAGE;
 --
 -- Create table
